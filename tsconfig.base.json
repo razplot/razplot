@@ -16,6 +16,21 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@razplot/source"]
+    "customConditions": ["@razplot/source"],
+    "paths": {
+      "@razplot/data-access": ["libs/shared/data-access/src/index.ts"],
+      "@razplot/email-client": ["libs/shared/email-client/src/index.ts"],
+      "@razplot/file-processing": ["libs/shared/file-processing/src/index.ts"],
+      "@razplot/gemini-client": ["libs/shared/gemini-client/src/index.ts"],
+      "@razplot/storage-client": ["libs/shared/storage-client/src/index.ts"],
+      "@razplot/stripe-client": ["libs/shared/stripe-client/src/index.ts"],
+      "@razplot/supabase-client": ["libs/shared/supabase-client/src/index.ts"],
+      "@razplot/types": ["libs/shared/types/src/index.ts"],
+      "@razplot/ui": ["libs/shared/ui/src/index.ts"],
+      "@razplot/ui/server": ["libs/shared/ui/src/server.ts"],
+      "@razplot/whatsapp-provider": [
+        "libs/shared/whatsapp-provider/src/index.ts"
+      ]
+    }
   }
 }

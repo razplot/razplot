@@ -1,0 +1,10 @@
+{
+  "name": "public-website-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/public-website-e2e/src",
+  "tags": [],
+  "implicitDependencies": ["public-website"],
+  "// targets": "to see all targets run: nx show project public-website-e2e --web",
+  "targets": {}
+}

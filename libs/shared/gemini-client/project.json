@@ -1,0 +1,19 @@
+{
+  "name": "gemini-client",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/gemini-client/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/shared/gemini-client",
+        "main": "libs/shared/gemini-client/src/index.ts",
+        "tsConfig": "libs/shared/gemini-client/tsconfig.lib.json",
+        "assets": ["libs/shared/gemini-client/*.md"]
+      }
+    }
+  }
+}

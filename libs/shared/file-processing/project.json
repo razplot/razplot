@@ -1,0 +1,19 @@
+{
+  "name": "file-processing",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/file-processing/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/shared/file-processing",
+        "main": "libs/shared/file-processing/src/index.ts",
+        "tsConfig": "libs/shared/file-processing/tsconfig.lib.json",
+        "assets": ["libs/shared/file-processing/*.md"]
+      }
+    }
+  }
+}

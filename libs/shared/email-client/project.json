@@ -1,0 +1,19 @@
+{
+  "name": "email-client",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/email-client/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/shared/email-client",
+        "main": "libs/shared/email-client/src/index.ts",
+        "tsConfig": "libs/shared/email-client/tsconfig.lib.json",
+        "assets": ["libs/shared/email-client/*.md"]
+      }
+    }
+  }
+}

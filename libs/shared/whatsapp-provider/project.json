@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-provider",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/whatsapp-provider/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/shared/whatsapp-provider",
+        "main": "libs/shared/whatsapp-provider/src/index.ts",
+        "tsConfig": "libs/shared/whatsapp-provider/tsconfig.lib.json",
+        "assets": ["libs/shared/whatsapp-provider/*.md"]
+      }
+    }
+  }
+}

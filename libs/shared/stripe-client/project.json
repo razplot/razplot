@@ -1,0 +1,19 @@
+{
+  "name": "stripe-client",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/stripe-client/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/shared/stripe-client",
+        "main": "libs/shared/stripe-client/src/index.ts",
+        "tsConfig": "libs/shared/stripe-client/tsconfig.lib.json",
+        "assets": ["libs/shared/stripe-client/*.md"]
+      }
+    }
+  }
+}

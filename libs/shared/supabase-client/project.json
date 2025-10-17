@@ -1,0 +1,19 @@
+{
+  "name": "supabase-client",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/supabase-client/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/shared/supabase-client",
+        "main": "libs/shared/supabase-client/src/index.ts",
+        "tsConfig": "libs/shared/supabase-client/tsconfig.lib.json",
+        "assets": ["libs/shared/supabase-client/*.md"]
+      }
+    }
+  }
+}
